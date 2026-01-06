@@ -3,98 +3,219 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PayFlex.Law - Legal Retainer & Fee Management (Coming Soon)</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; line-height: 1.6; color: #333; }
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-    header { background: #000; color: #fff; padding: 20px 0; }
-    header h1 { font-size: 24px; font-weight: 600; }
-    nav { margin-top: 10px; }
-    nav a { color: #fff; text-decoration: none; margin-right: 20px; }
-    .hero { background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%); color: #fff; padding: 150px 20px; text-align: center; min-height: 600px; display: flex; align-items: center; justify-content: center; }
-    .hero-content h2 { font-size: 48px; font-weight: 700; margin-bottom: 20px; }
-    .hero-content p { font-size: 22px; margin-bottom: 30px; opacity: 0.95; max-width: 700px; }
-    .coming-soon { display: inline-block; background: #fff; color: #4a5568; padding: 15px 40px; border-radius: 5px; font-weight: 600; font-size: 18px; margin-top: 20px; }
-    section { padding: 80px 20px; }
-    h2 { font-size: 36px; margin-bottom: 20px; text-align: center; }
-    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 40px; }
-    .feature { padding: 30px; border: 1px solid #e0e0e0; border-radius: 8px; }
-    .feature h3 { font-size: 24px; margin-bottom: 15px; color: #4a5568; }
-    footer { background: #000; color: #fff; padding: 40px 20px; text-align: center; }
-  </style>
+  <title>PayFlex Law — Legal Payment Access Platform</title>
+  <meta name="description" content="Modern legal payment solutions for law firms and clients. Make representation accessible without capital risk.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-<header>
-  <div class="container">
-    <h1>PayFlex.Law</h1>
-    <nav>
-      <a href="/apps/payflex-systems/index.html">PayFlex Systems</a>
-      <a href="/apps/payflex-health/index.html">PayFlex.Health</a>
-    </nav>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="hero-content">
-    <h2>PayFlex.Law</h2>
-    <p>
-      Legal access without pricing people out.<br>
-      Retainer management that works for firms and clients.
-    </p>
-    <div class="coming-soon">Coming Soon</div>
-    <p style="margin-top: 30px; font-size: 16px; opacity: 0.8;">
-      Part of PayFlex Systems
-    </p>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <h2>What PayFlex.Law Does</h2>
-    <div class="features">
-      <div class="feature">
-        <h3>Structured Retainers</h3>
-        <p>Clients pay legal fees over time. You get paid upfront. Automated retainer management keeps everything compliant.</p>
-      </div>
-
-      <div class="feature">
-        <h3>Payment Flexibility</h3>
-        <p>Offer affordable payment options without acting as a lender or managing collections.</p>
-      </div>
-
-      <div class="feature">
-        <h3>Fully Compliant</h3>
-        <p>Built for trust accounting rules. PayFlex operates the payment rails — you control the accounts.</p>
-      </div>
-
-      <div class="feature">
-        <h3>No Balance Risk</h3>
-        <p>Clients fund their retainers. You get paid. PayFlex handles the structure — never carries the balance.</p>
-      </div>
-
-      <div class="feature">
-        <h3>Proven Infrastructure</h3>
-        <p>Same payment system as PayFlex.Health. Already deployed, tested, and compliant.</p>
-      </div>
-
-      <div class="feature">
-        <h3>Legal-Specific Configuration</h3>
-        <p>Built for law firms. Trust accounting, ethics compliance, and reporting designed for legal operations.</p>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">PayFlex Law</a>
+      <div class="nav-links">
+        <a href="how-it-works.html">How It Works</a>
+        <a href="for-firms.html">For Law Firms</a>
+        <a href="about.html">About</a>
+        <a href="https://payflexsystems.com" class="btn btn-outline">PayFlex Systems</a>
+        <a href="login.html" class="btn btn-nav">Login</a>
       </div>
     </div>
-  </div>
-</section>
+  </nav>
 
-<footer>
-  <div class="container">
-    <p>Part of PayFlex Systems.</p>
-    <p style="margin-top: 20px; font-size: 14px; opacity: 0.8;">
-      Built with purpose. Designed for scale.
-    </p>
-  </div>
-</footer>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=2000&q=80" alt="">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">PayFlex Law</h1>
+      <p class="hero-tagline">Legal representation without the capital barrier.</p>
+      <p class="hero-description">
+        Modern payment infrastructure for law firms that want to get paid<br>
+        without pricing clients out of representation.
+      </p>
+      <div class="hero-cta">
+        <a href="login.html" class="btn btn-primary">Login</a>
+        <a href="for-firms.html" class="btn btn-secondary">For Law Firms</a>
+      </div>
+    </div>
+  </section>
 
+  <!-- What It Is -->
+  <section class="section section-light" id="platform">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">The Platform</span>
+        <h2 class="section-title">Legal financing,<br>built for dignity.</h2>
+        <p class="section-subtitle">
+          PayFlex Law is payment access infrastructure for law firms. Clients fund retainers over time.
+          Firms get paid upfront. Nobody carries the balance.
+        </p>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-number">01</div>
+          <h3>Structured Retainers</h3>
+          <p>Allow clients to pay legal fees over time with automated retainer management and trust accounting compliance.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-number">02</div>
+          <h3>Payment Flexibility</h3>
+          <p>Provide affordable payment options without compromising your cash flow or acting as a lender.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-number">03</div>
+          <h3>Trust Account Safe</h3>
+          <p>Fully compliant with trust accounting rules. PayFlex operates the rails, not the trust accounts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Different -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Why PayFlex Law</span>
+        <h2 class="section-title">Same rails as PayFlex Health.<br>Different ruleset.</h2>
+        <p class="section-subtitle">
+          Built on the same payment infrastructure. Proven, compliant, and scalable.<br>
+          Legal-specific configurations, compliance checks, and reporting tailored for law firm operations.
+        </p>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>No Capital Risk</h3>
+          <p>Clients fund retainers. Law firms get paid. PayFlex never carries the balance. You're not a bank, and neither are we.</p>
+        </div>
+        
+        <div class="feature-card">
+          <h3>Trust Accounting Compliant</h3>
+          <p>Designed with state bar rules in mind. Funds flow through proper channels. No commingling, no exposure.</p>
+        </div>
+        
+        <div class="feature-card">
+          <h3>Transparent Pricing</h3>
+          <p>No hidden fees, no bait-and-switch. Clients know what they're paying. Firms know what they're receiving.</p>
+        </div>
+        
+        <div class="feature-card">
+          <h3>Fast Implementation</h3>
+          <p>Integrate with your existing practice management system or use standalone. No six-month rollout theater.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- For Law Firms -->
+  <section class="section section-gray" id="for-firms">
+    <div class="container">
+      <div class="split-content">
+        <div class="split-image">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Law office">
+        </div>
+        <div class="split-text">
+          <span class="eyebrow">For Law Firms</span>
+          <h2>Make representation accessible.<br>Get paid upfront.</h2>
+          <p>
+            PayFlex Law enables firms to offer payment plans without acting as a lender or carrying risk.
+            Clients pay over time. Firms receive funds upfront. The platform handles compliance, collections, and reporting.
+          </p>
+          <p>
+            <strong>Ideal for:</strong> Family law, estate planning, criminal defense, immigration, personal injury (non-contingency), small business representation.
+          </p>
+          <p>
+            <a href="https://payflexsystems.com/providers/apply" class="btn btn-primary">Apply as a Firm</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section section-light" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">The Process</span>
+        <h2 class="section-title">Three steps. No bureaucracy.</h2>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-number">1</div>
+          <h3>Firm Onboards</h3>
+          <p>Complete provider application. We verify credentials, entity structure, and trust account compliance. Approval in 3-5 business days.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-number">2</div>
+          <h3>Client Selects Plan</h3>
+          <p>Client chooses payment schedule during engagement letter. Retainer is funded incrementally. You get paid upfront via ACH.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-number">3</div>
+          <h3>Platform Handles Rest</h3>
+          <p>Automated billing, compliance reporting, and collections. You focus on representation. We handle payment infrastructure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section-cta">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">Ready to get started?</h2>
+        <p class="cta-description">
+          Access your account or apply to join our network.
+        </p>
+        <div class="cta-buttons">
+          <a href="login.html" class="btn btn-primary btn-large">Login to Your Account</a>
+          <a href="https://payflexsystems.com/providers/apply" class="btn btn-outline btn-large">Apply as a Firm</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">PayFlex Law</div>
+          <p class="footer-tagline">Legal representation without the capital barrier.</p>
+          <p class="footer-legal">Part of PayFlex Systems</p>
+        </div>
+        <div class="footer-links">
+          <h4>Product</h4>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="for-firms.html">For Law Firms</a>
+          <a href="login.html">Login</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="about.html">About</a>
+          <a href="https://payflexsystems.com">PayFlex Systems</a>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 PayFlex Law. A product of PayFlex Systems. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
